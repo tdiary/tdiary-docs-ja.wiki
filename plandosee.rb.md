@@ -1,0 +1,1 @@
+http://i16.jp/soft/plandosee.rb.htm
