@@ -8,5 +8,5 @@
 
 # 記事
 
-*[はてなブックマークのコメント一覧非表示機能について - HsbtDiary(2008-08-30)](http://www.hsbt.org/diary/20080830.html#p01)
-*[はてなブックマークのコメント一覧非表示機能について - はてなブックマーク日記 - 機能変更、お知らせなど](http://hatena.g.hatena.ne.jp/hatenabookmark/20080829/1219979941)
+* [はてなブックマークのコメント一覧非表示機能について - HsbtDiary(2008-08-30)](http://www.hsbt.org/diary/20080830.html#p01)
+* [はてなブックマークのコメント一覧非表示機能について - はてなブックマーク日記 - 機能変更、お知らせなど](http://hatena.g.hatena.ne.jp/hatenabookmark/20080829/1219979941)

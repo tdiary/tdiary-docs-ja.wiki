@@ -16,5 +16,5 @@ URLの末尾にxhtml=onとすればそのページのXHTML版をブラウザに�
 また設定により、常にXHTMLデータを出力するようにすることも出来ます。
 
 # 対応ブラウザ
-*Mozilla及びMozilla Firefox
-*InternetExplorer + MathPlayer
+* Mozilla及びMozilla Firefox
+* InternetExplorer + MathPlayer

@@ -7,4 +7,4 @@ hb_footerは自分のエントリーに関する他人のはてブコメント�
 プラグインを有効にする
 
 # 記事
-*[30 &#171; 12月 &#171; 2005 &#171; blog.ishinao.net](http://blog.ishinao.net/2005/12/30/)
+* [30 &#171; 12月 &#171; 2005 &#171; blog.ishinao.net](http://blog.ishinao.net/2005/12/30/)

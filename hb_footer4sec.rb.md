@@ -7,8 +7,8 @@
 プラグインを有効にする
 
 # 記事
-*[12月 &#171; 2005 &#171; blog.ishinao.net](http://blog.ishinao.net/2005/12/)
+* [12月 &#171; 2005 &#171; blog.ishinao.net](http://blog.ishinao.net/2005/12/)
 
 # 関連
 
-*[hb_footer.rb]
+* [hb_footer.rb]

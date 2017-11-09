@@ -13,9 +13,9 @@ Google sitemaps 用のXMLを任意のディレクトリに出力するプラグ�
 
 # 備考
 Google sitemaps側でもXMLのパス設定等が必要になります。必ずGoogle sitemaps側の設定を行ってください。
-*[Google サイトマップ](https://www.google.com/accounts/ServiceLogin?service=sitemaps)
-*[Google サイトマップについて](https://www.google.com/webmasters/sitemaps/docs/ja/about.html)
+* [Google サイトマップ](https://www.google.com/accounts/ServiceLogin?service=sitemaps)
+* [Google サイトマップについて](https://www.google.com/webmasters/sitemaps/docs/ja/about.html)
 
 # 配布
 下記サイトよりダウンロードが可能です。
-*[(´・ω・)つ TAGURAIN(2006-06-28)](http://d.bulkitem.com/20060628.html#p01)
+* [(´・ω・)つ TAGURAIN(2006-06-28)](http://d.bulkitem.com/20060628.html#p01)
