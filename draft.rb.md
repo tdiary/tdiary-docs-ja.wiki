@@ -12,7 +12,7 @@ tDiary の設定画面で draft プラグインを有効にする
 
 HTML5のWebストレージに非対応のブラウザでは動かない。
 
-#関連する記事
+# 関連する記事
 
 *[テキストエリアの内容を Web Storage に保存する下書きプラグインを書いた - まちゅダイアリー(2010-08-16)](http://www.machu.jp/diary/20100816.html#p01)
 *[tDiary: 下書きプラグイン(draft.rb)を試す - ただのにっき(2010-08-16)](http://sho.tdiary.net/20100816.html)

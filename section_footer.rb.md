@@ -11,7 +11,7 @@
 * このエントリを含む Buzzurl
 * Permalink
 
-#注意事項
+# 注意事項
 * blogkitでは動きません
 * セキュアな環境では動きません
 * category_to_tag.rb と同時に使うことはできません

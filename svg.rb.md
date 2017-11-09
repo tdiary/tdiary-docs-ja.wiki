@@ -5,7 +5,7 @@
 http://www.hinet.mydns.jp/~hiraku/20010111.html
 
 # 使い方
-##svgメソッド
+## svgメソッド
 svg(name, replace, width, height)
 ### name
 参照するSVGファイルのURLを指定します。
@@ -15,7 +15,7 @@ svg(name, replace, width, height)
 (省略可能)SVGを表示する際の幅・高さを指定します。
 指定したSVGファイルを参照するOBJECT要素を文中に埋め込みます。
 
-##svgtメソッド
+## svgtメソッド
 svgt(name, replace, width, height)
 ### name
 参照するSVGファイルのURLを指定します。

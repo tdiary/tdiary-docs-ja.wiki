@@ -1,9 +1,9 @@
 PubMed ID から論文のリファレンスを作成して、表示するプラグイン。
 
-##入手
+## 入手
 http://itoshi.tv/p/pubmed.rb
 
-##使い方
+## 使い方
 
  <%= pubmed 'PubMed ID' %>
 
@@ -11,8 +11,8 @@ http://itoshi.tv/p/pubmed.rb
 
 http://itoshi.tv/p/pubmed.rb からダウンロードできます。
 
-##インストール
-###BioRubyのインストール
+## インストール
+### BioRubyのインストール
 
 動作には[BioRuby](http://bioruby.org)が必要です。BioRubyは以下のようにインストールしてください。
 
@@ -30,17 +30,17 @@ http://itoshi.tv/p/pubmed.rb からダウンロードできます。
 
 と表示されれば成功です。
 
-###プラグインのインストール
+### プラグインのインストール
 
 プラグインのインストールは以下の通りです。
 
 pubmed.rb を misc/plugin へコピーし、「追記」->「設定」->「プラグイン選択」から pubmed.rb を選んでください。
 
-##表示例
+## 表示例
 http://itoshi.tv/d/?date=20050119#p06
 を参照してくだい。
 
-##ローカルにBioRubyをインストールする場合
+## ローカルにBioRubyをインストールする場合
 例えば、/home/itoshi/lib 以下にインストールした場合は、
 .htaccessに
  SetEnv RUBYLIB /home/itoshi/lib

@@ -1,9 +1,9 @@
 http://tdiary-users.sourceforge.jp/cgi-bin/wiki.cgi?mycmd=edit&mypage=mapion%2Erb
 
-#概要
+# 概要
 [Mapion](http://www.mapion.co.jp/)を使って、地図上の特定の場所へのリンクを生成します。緯度と経度の情報が必要です。もちろん、日本専用。
 
-#使い方
+# 使い方
 <%=map_link el, nl%>
 
 ### el
@@ -12,5 +12,5 @@ http://tdiary-users.sourceforge.jp/cgi-bin/wiki.cgi?mycmd=edit&mypage=mapion%2Er
 北緯。「時/分/秒」の形式の文字列。秒は小数点以下3桁まで指定可能
 
 Mapion上で特定の場所を表示させると、ページの下の方にその地図へのURLが出るので、そこからelおよびnlパラメタを拾ってくることができます(上と同じ形式です)。
-#注意事項
+# 注意事項
 *Mapionの使っている経緯度座標は「旧日本測地系（Tokyo Datum）」という規格に沿ったものです。そのため、GPS搭載携帯電話等から取得した経緯度の値で入力した場合、地図がずれる場合があります。

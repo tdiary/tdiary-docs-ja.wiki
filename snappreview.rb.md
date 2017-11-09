@@ -1,7 +1,7 @@
 # 概要
 [Snap Shot](http://www.snap.com/about/shots.php?lang=ja-jp)をtDiaryで使うためのプラグインです。
 
-#配布元
+# 配布元
 http://different-view.jp/~vette/108/snappreview.rb.html
 
 # 使い方

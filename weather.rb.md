@@ -1,14 +1,14 @@
-#その日の天気プラグイン
+# その日の天気プラグイン
 
 その日の天気を、その日の日記を最初に更新する時に取得して保存し、それぞれの日の日記の上部に表示します。
 
-#入手方法
+# 入手方法
 
 tDiary-1.5.5以降に収録されています。
 
-#使い方
+# 使い方
 
-##インストール方法
+## インストール方法
 
 weatherプラグインを有効にしてください。
 
@@ -37,7 +37,7 @@ weatherプラグインを有効にしてください。
 
 天気の表示内容は、html_stringとi_html_stringが生成しています。天気や温度以外に、風向きなどのデータも保存されていますので、必要な場合はそれぞれのメソッドを編集あるいはうわがきしてカスタマイズしてください。
 
-##保存される天気データについて
+## 保存される天気データについて
 
 天気データは、@options['weather.dir']に設定したディレクトリか、 @cache_path/weather/ ディレクトリ以下に、年/年月.weather というファイル名で保存されます。タブ区切りのテキストファイルですので必要に応じて編集することができます。タブの数を変えてしまわないように気をつけて編集してください。フォーマットの詳細は、Weather.to_sメソッドを参照してください。
 
@@ -48,7 +48,7 @@ weatherプラグインを有効にしてください。
 
 場合に、取得されます。
 
-##オプション
+## オプション
 
 指定しなくてもいい項目については、プラグインのファイル内を参照してください。
 
@@ -59,11 +59,11 @@ weatherプラグインを有効にしてください。
 
 情報の二次利用が制限されている場合がありますので、そのようなWWWページから情報を取得しないように注意してください。 
 
-##天気データのタイムゾーンについて
+## 天気データのタイムゾーンについて
 
 1.1.2.20から天気データをタイムゾーンと一緒に記録するようにしました。日記自体のタイムゾーンと関係なく天気の時刻を表示できます。これで転勤属のあなたも安心。1.1.2.20以降を使って、環境変数TZかオプション@options['weather.tz']が設定されている場合にタイムゾーンを記録します。詳しくはプラグインに含まれている文書をご覧ください。
 
-##天候の翻訳について
+## 天候の翻訳について
 
 NWSからのデータは英語ですので、適当に日本語に直してから出力するようにしてあります。翻訳は、WeatherTranslatorモジュールによっていて、変換表は、 Weatherクラスに、Words_jaというハッシュ定数として与えてあります。
 
@@ -88,7 +88,7 @@ Light small hail and/or snow pellets showers と出ました。http://www.iknet.
 
 jun.o 2003/12/20 http://r1100r.zapto.org/diary/?date=20031220
 
-##天気の表示場所について
+## 天気の表示場所について
 
 現在は、body_enter_procを使って天気を表示していますので、取得した天気は日記の本文の上に表示されます。日記の本文の下に表示したい場合には、最後の方のadd_body_enter_procをadd_body_leave_procに書きかえてください。
 
@@ -187,18 +187,18 @@ weather.rb自体の変更例 -div spanタグと、タイムスタンプを表示
   		# weather
   		r << %Q|<a href="#{@url}">|
 
-#まだやるべきこと
+# まだやるべきこと
 
 * 天気に応じたアイコンの表示 -どうやろうか？
 * NOAA以外からのデータ取得の検討…権利関係が複雑ですう(と思っているのはzundaだけか？)
 
-#謝辞
+# 謝辞
 
 その日の天気プラグインのアイディアを提供してくださったhsbtさん、実装のヒントを提供してくださったzoeさんに感謝します。また、NOAAの情報を提供してくださったkotakさんに感謝します。
 
 The author appreciates National Weather Service http://weather.noaa.gov/ making such valuable data available in public domain as described in http://www.noaa.gov/wx.html.
 
-#更新履歴
+# 更新履歴
 * 2003-03-11 リリース-[zunda] 
 * 2003-03-12 (1.1.2.19) 語彙に小雪([ただただし]さん発案)とにわか雪を追加しました-[zunda]
 * 2003-03-17 (1.1.2.20) タイムゾーンを記録するようにしました-[zunda]
@@ -216,7 +216,7 @@ The author appreciates National Weather Service http://weather.noaa.gov/ making 
   [%r|\s*\bdrizzle\b\s*|i, 'こぬか雨"'],
 * 2003-05-05 (1.1.2.29) 携帯端末での閲覧に対応しました。-[zunda]
 * 2003-05-07 (1.1.2.31) 「Light rainwith thunder/Cumulonimbus clouds observed」に対応しました。「雷ありの霧雨/積乱雲」でいかがでしょう？-[zunda]
-  *"霧雨with thunder/℃umulonimbus clouds observed" といわれました。うーんなんて訳しましょう^^;
+  * "霧雨with thunder/℃umulonimbus clouds observed" といわれました。うーんなんて訳しましょう^^;
   [%r|\A(.*)/(.*)|, '"#{S.new( $1 ).translate( table )}/#{S.new( $2 ).translate( table )}"'],
   [%r|^(.*?) with (.*)$|i, '"#{S.new( $2 ).translate( table )}ありの#{S.new( $1 ).translate( table )}"'],
   [%r|\s*\bthunder( storm)?\b\s*|i, '"雷"'],

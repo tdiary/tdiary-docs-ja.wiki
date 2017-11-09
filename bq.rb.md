@@ -19,7 +19,7 @@ blockquoteを使った引用を生成する
 * title: 引用元のタイトル
 * url:   引用元のURL
 
-##Wikiスタイル
+## Wikiスタイル
  {{bq 'src','title','url'}}
 
 

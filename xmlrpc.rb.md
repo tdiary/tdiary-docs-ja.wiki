@@ -1,8 +1,8 @@
-#機能
+# 機能
 
 blogger API/metaWeblog API/MovableType APIでのtDiaryの更新ができます。
 
-#インストール方法
+# インストール方法
 
 * xmlrpc.rb
 * ja/xmlrpc.rb
@@ -20,7 +20,7 @@ index.rbを設置したディレクトリにrsd.xmlというファイルを作�
 ""** Refererを送出しないブラウザを拒否を【しない】にする
 ""** CSRF防止キーによる防衛を【する】にし、CSRF 防止キーを設定する。
 
-#使用方法
+# 使用方法
 
 設定画面から'XML-RPC API'を選択してXML-RPC APIの設定を行いOKボタンをクリックします。
 
