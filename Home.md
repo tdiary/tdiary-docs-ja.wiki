@@ -241,3 +241,22 @@
 * [yahoo_kousei.rb](yahoo_kousei.rb)
 * [yahoo_map.rb](yahoo_map.rb)
 * [youtube.rb](youtube.rb)
+
+# スタイル
+* [[BlogRDスタイル]]
+* [[BlogWikiスタイル]]
+* [[Blogスタイル]]
+* [[GFMスタイル]]
+* [[Hatenaスタイル]]
+* [[Markdownスタイル]]
+* [[RDスタイル]]
+* [[Regexスタイル]]
+* [[Wikiスタイル]]
+* [[emptDiaryスタイル]]
+* [[etDiaryスタイル]]
+* [[etdiaryスタイル]]
+* [[hatenaスタイル]]
+* [[markdownスタイル]]
+* [[rdスタイル]]
+* [[tDiaryスタイル]]
+* [[wikiスタイル]]

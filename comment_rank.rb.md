@@ -19,7 +19,7 @@
 [セキュア可]
 
 # その他
-""Copyright (C) 2002 by zoe <http://www.kasumi.sakura.ne.jp/~zoe/tdiary/>
-""
-""Original: http://www.kasumi.sakura.ne.jp/~zoe/tdiary/?date=20011221#p02
-""Modified: by TADA Tadashi <http://sho.tdiary.net/>
+> Copyright (C) 2002 by zoe <http://www.kasumi.sakura.ne.jp/~zoe/tdiary/>
+> 
+> Original: http://www.kasumi.sakura.ne.jp/~zoe/tdiary/?date=20011221#p02
+> Modified: by TADA Tadashi <http://sho.tdiary.net/>
