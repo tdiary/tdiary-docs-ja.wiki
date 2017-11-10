@@ -1,4 +1,4 @@
-紹介されているページ　[http://i16.jp/soft/title_link.rb.htm]
+紹介されているページ　[[http://i16.jp/soft/title_link.rb.htm]]
 
 title_list.rbの派生版です。 
 
@@ -15,4 +15,4 @@ title_list.rbでは日付にリンクが貼られるだけでしたが、title_l
 
 とします。
 
-参考ページ　[http://blog.mahoroba.ne.jp/o-go/]
+参考ページ　[[http://blog.mahoroba.ne.jp/o-go/]]

@@ -11,4 +11,4 @@
 
 # 関連
 
-* [hb_footer.rb]
+* [[hb_footer.rb]]

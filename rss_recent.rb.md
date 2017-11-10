@@ -1,1 +1,1 @@
-→[rss-recent.rb]
+→[[rss-recent.rb]]

@@ -16,4 +16,4 @@
 
 # その他
 mod_rewriteでyyyymmdd.html形式をつかっている方は、
-あわせて[section_permalink_anchor.rb]もお使いください。
+あわせて[[section_permalink_anchor.rb]]もお使いください。

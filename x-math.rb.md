@@ -1,13 +1,13 @@
 # 概要
 TeXの数式から変換したMathMLを日記に書き込めるようになります。
 
-[XHTML化プラグイン]が必要です。
+[[XHTML化プラグイン]]が必要です。
 
 
 # 配布元
 XHTML化キットに付属しています。
 
-[http://www.hinet.mydns.jp/~hiraku/20010102.html]
+[[http://www.hinet.mydns.jp/~hiraku/20010102.html]]
 
 # 使い方
 文中に数式を入れるmathコマンドと、数式だけの段落を作るdmathコマンドがあります。

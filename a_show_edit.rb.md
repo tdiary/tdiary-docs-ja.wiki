@@ -5,4 +5,4 @@
 http://ponx.s5.xrea.com/hiki/ja/a_show_edit.rb.html
 
 # 関連プラグイン
-* [a.rb]
+* [[a.rb]]

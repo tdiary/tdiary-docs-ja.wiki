@@ -5,7 +5,7 @@ http://akismet.com のspam判定サービスを使って、ツッコミやTrackB
 ## (1) Akismet API keyを取得する
 個人利用向けの フリーなAPIキー| http://akismet.com/personal/ を取得する。といっても読めばわかるとおり、 [WordPress.comのアカウント](http://wordpress.com/signup/)を取得するのと同義です。
 
-メールによるconfirmation後、profileの編集画面に「Your API Key」という12桁の文字列が表示されるので、クリップボードにでもコピーしておきましょう。というか、英語がよくわからない人は[このへん [[khttp://bd.dotted.jp/archives/92/]を参照すると良いでしょう。
+メールによるconfirmation後、profileの編集画面に「Your API Key」という12桁の文字列が表示されるので、クリップボードにでもコピーしておきましょう。というか、英語がよくわからない人は[[このへん [[khttp://bd.dotted.jp/archives/92/]]を参照すると良いでしょう。
 
 ## (2) tDiary上で設定
 プラグイン選択で「akismet.rb」を有効にす ると、「セキュリティ」の中に「Akismet spamフィルタ」が追加されるので、設定画面を開きます。(1)で取得したkeyを入力し、 フィルタを有効にしましょう。

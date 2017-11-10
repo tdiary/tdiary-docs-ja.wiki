@@ -3,7 +3,7 @@ mod_rewriteが使える環境で、セクションのパーマリンクを「201
 
 # 使い方
 * 設定画面から有効にしてください。
-* [section_permalink.rb]と一緒に使ってください。
+* [[section_permalink.rb]]と一緒に使ってください。
 
 # 備考
 

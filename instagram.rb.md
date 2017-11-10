@@ -67,7 +67,7 @@ instagram.rbをプラグイン用ディレクトリに配置してください�
 
 * [tdiary-contrib/plugin/instagr.rb](https://raw.github.com/tdiary/tdiary-contrib/master/plugin/instagram.rb)
 
-2015/12/28時点のinstagr.rbを利用していた方は、2015/12/29以降の [instagr.rb] および [instagram.rb] を有効にしていただくことで、これまでの日記データを修正することなく利用可能です。
+2015/12/28時点のinstagr.rbを利用していた方は、2015/12/29以降の [[instagr.rb]] および [[instagram.rb]] を有効にしていただくことで、これまでの日記データを修正することなく利用可能です。
 
 * [tdiary-contrib/plugin/instagr.rb](https://raw.github.com/tdiary/tdiary-contrib/master/plugin/instagr.rb)
 
@@ -82,6 +82,6 @@ instagram.rbをプラグイン用ディレクトリに配置してください�
 {{instagr 'http://instagr.am/p/9z71/', :large}}
 ```
 
-* 2015/12/28時点のinstagr.rbを利用していた方は、2015/12/29以降の [instagr.rb] および [instagram.rb] を有効にしていただくことで、これまでの日記データを修正することなく利用可能です。
+* 2015/12/28時点のinstagr.rbを利用していた方は、2015/12/29以降の [[instagr.rb]] および [[instagram.rb]] を有効にしていただくことで、これまでの日記データを修正することなく利用可能です。
 
 * その他、[作者のtDiary](http://www.tamoot.net/d/20110126.html#p01)でも確認できます。

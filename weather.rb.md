@@ -199,23 +199,23 @@ weather.rb自体の変更例 -div spanタグと、タイムスタンプを表示
 The author appreciates National Weather Service http://weather.noaa.gov/ making such valuable data available in public domain as described in http://www.noaa.gov/wx.html.
 
 # 更新履歴
-* 2003-03-11 リリース-[zunda] 
-* 2003-03-12 (1.1.2.19) 語彙に小雪([ただただし]さん発案)とにわか雪を追加しました-[zunda]
-* 2003-03-17 (1.1.2.20) タイムゾーンを記録するようにしました-[zunda]
-* 2003-03-20 (1.1.2.23) 「Light drizzle - 小雨ではいかがでしょう？」に対応しました。ありがとうございました。-[zunda]
+* 2003-03-11 リリース-[[zunda]] 
+* 2003-03-12 (1.1.2.19) 語彙に小雪([[ただただし]]さん発案)とにわか雪を追加しました-[[zunda]]
+* 2003-03-17 (1.1.2.20) タイムゾーンを記録するようにしました-[[zunda]]
+* 2003-03-20 (1.1.2.23) 「Light drizzle - 小雨ではいかがでしょう？」に対応しました。ありがとうございました。-[[zunda]]
   [%r|\s*\blight drizzle\b\s*|i, '"小雨"'],
-* 2003-03-25 (1.1.2.25) 「"Haze"と出ました。「霞」でしょうか。」に対応しました。ありがとうございました。ついでに、mistを靄(もや)ではなくて霞(かすみ)としていた間違いを修正しました。僕の目にも霞が…(おい -[zunda]
+* 2003-03-25 (1.1.2.25) 「"Haze"と出ました。「霞」でしょうか。」に対応しました。ありがとうございました。ついでに、mistを靄(もや)ではなくて霞(かすみ)としていた間違いを修正しました。僕の目にも霞が…(おい -[[zunda]]
   [%r|\s*\bmist\b\s*|i, '"靄"'],
   [%r|\s*\bhaze\b\s*|i, '"霞"'],
-* 2003-03-27 (1.1.2.26) sandを「黄砂」として追加しました。こさかさん、ありがとうございました。-[zunda]
+* 2003-03-27 (1.1.2.26) sandを「黄砂」として追加しました。こさかさん、ありがとうございました。-[[zunda]]
   [%r|\s*\bsand\b\s*|i, '"黄砂"'],
-* 2003-03-28 (1.1.2.27) overcastを「曇」として追加しました。kotakさん、ありがとうございました。-[zunda]
+* 2003-03-28 (1.1.2.27) overcastを「曇」として追加しました。kotakさん、ありがとうございました。-[[zunda]]
   [%r|\s*\bovercast\b\s*|i, '"曇"'],
-* 2003-04-14 天気の表示場所について追記しました -[zunda]
-* 2003-04-15 (1.1.2.28) drizzleを「こぬか雨」として追加しました。light drizzleはもう入れてあったのにね。-[zunda]
+* 2003-04-14 天気の表示場所について追記しました -[[zunda]]
+* 2003-04-15 (1.1.2.28) drizzleを「こぬか雨」として追加しました。light drizzleはもう入れてあったのにね。-[[zunda]]
   [%r|\s*\bdrizzle\b\s*|i, 'こぬか雨"'],
-* 2003-05-05 (1.1.2.29) 携帯端末での閲覧に対応しました。-[zunda]
-* 2003-05-07 (1.1.2.31) 「Light rainwith thunder/Cumulonimbus clouds observed」に対応しました。「雷ありの霧雨/積乱雲」でいかがでしょう？-[zunda]
+* 2003-05-05 (1.1.2.29) 携帯端末での閲覧に対応しました。-[[zunda]]
+* 2003-05-07 (1.1.2.31) 「Light rainwith thunder/Cumulonimbus clouds observed」に対応しました。「雷ありの霧雨/積乱雲」でいかがでしょう？-[[zunda]]
   * "霧雨with thunder/℃umulonimbus clouds observed" といわれました。うーんなんて訳しましょう^^;
   [%r|\A(.*)/(.*)|, '"#{S.new( $1 ).translate( table )}/#{S.new( $2 ).translate( table )}"'],
   [%r|^(.*?) with (.*)$|i, '"#{S.new( $2 ).translate( table )}ありの#{S.new( $1 ).translate( table )}"'],
@@ -223,43 +223,43 @@ The author appreciates National Weather Service http://weather.noaa.gov/ making 
   [%r|\s*\bcumulonimbus clouds\b\s*|i, '"積乱雲"'],
   [%r|\s*\bobserved\b\s*|i, '""'],
   [%r|\s*\bC\b\s*|, '"℃"'],
-* 2003-05-07 (1.1.2.32) 「…during the past hour(s)」に対応。「直前まで…」でいかがでしょうか？halchanさんありがとうございました。-[zunda]
+* 2003-05-07 (1.1.2.32) 「…during the past hour(s)」に対応。「直前まで…」でいかがでしょうか？halchanさんありがとうございました。-[[zunda]]
   [%r|^(.*?) during the past hours?$|i, '"直前まで#{S.new( $1 ).translate( table )}"'],
-* 2003-05-09 (1.1, tDiary-1.5.4に収録) tDiaryのCVSレポジトリに追加させていただきました。新1.1と旧1.1.2.32は同じものです。-[zunda]
-* 2003-05-26 (1.2) オプション名のtypoを修正しました。weahter.show_errorとweahter.show_mobileを使っていた方は、tdiary.confでそれぞれweather.show_errorとweather.show_mobileに変更して、これらのオプションを使っていなかった方はtdiary.confはそのまま、プラグイン本体をcvsレポジトリか上記ダウンロード元から更新してください。halchanさん、ご報告ありがとうございました。-[zunda]
-* 2003-06-03 (1.3) 「…in the vicinity」に対応。それほど詳しく訳出する必要がないかと思い、無視するようにしましたが、必要な方は、ソースの281行目くらいのコメントを外せば、「近辺で…」と訳します。こさかさん、ありがとうございました。さらに、単独で実行した場合には訳のテストをできるようにしました。ソースの最後の方をご覧ください。 -[zunda]
+* 2003-05-09 (1.1, tDiary-1.5.4に収録) tDiaryのCVSレポジトリに追加させていただきました。新1.1と旧1.1.2.32は同じものです。-[[zunda]]
+* 2003-05-26 (1.2) オプション名のtypoを修正しました。weahter.show_errorとweahter.show_mobileを使っていた方は、tdiary.confでそれぞれweather.show_errorとweather.show_mobileに変更して、これらのオプションを使っていなかった方はtdiary.confはそのまま、プラグイン本体をcvsレポジトリか上記ダウンロード元から更新してください。halchanさん、ご報告ありがとうございました。-[[zunda]]
+* 2003-06-03 (1.3) 「…in the vicinity」に対応。それほど詳しく訳出する必要がないかと思い、無視するようにしましたが、必要な方は、ソースの281行目くらいのコメントを外せば、「近辺で…」と訳します。こさかさん、ありがとうございました。さらに、単独で実行した場合には訳のテストをできるようにしました。ソースの最後の方をご覧ください。 -[[zunda]]
   #[%r|\s*\b([\w\s]+?) in the vicinity|i, '"近辺で#{S.new( $1).translate( table )}"'],
   [%r|\s*\bin the vicinity\b\s*|i, '""'],
 
-* 2003-06-06 (1.4) -[zunda]
+* 2003-06-06 (1.4) -[[zunda]]
   * データの古さチェックをするようにしました。デフォルトでは6時間以上古いデータは使いません。@option[weather.oldest']で調整できます。
   * towering cumulus cloudsに対応しました。
   [%r|\s*\bcumulus clouds\b\s*|i, '"積雲"'],
   [%r|\s*\btowering\b\s*|i, '""'],
 
-* 2003-07-21 (1.5) -[zunda]
+* 2003-07-21 (1.5) -[[zunda]]
   * wwwブラウザから基本的な設定をできるようにしました
   * ruby-1.8.0の正規表現の書法に対応しました
 
-* 2003-07-22 (1.6) -[zunda]
+* 2003-07-22 (1.6) -[[zunda]]
   * デバッグコードの消し忘れを修正しました
 
-* 2003-07-24 (1.7, tDiary-1.5.5に収録) -[zunda]
+* 2003-07-24 (1.7, tDiary-1.5.5に収録) -[[zunda]]
   * drizzleの訳語がシンタックスエラーを出していたのを修正しました。このプラグインをお使いの方は早目に更新してください。
 設定画面を表示した時に、 標準エラー出力にtrueまたはfalseの文字列を出力するようになっていました。 1.1.2.28の更新記録には律義に間違えたままのエントリーが書かれてる…。
 
   [%r|\s*\bdrizzle\b\s*|i, '"こぬか雨"'],
 
-* 2003-08-06 (1.8) -[zunda]
+* 2003-08-06 (1.8) -[[zunda]]
   * 稲光を追加しました。kotakさん、ありがとうございます。
 
   [%r[\s*\blightning\b\s*]i, '"稲光"'],
 
-* 2003-08-15 (1.9) -[zunda]
+* 2003-08-15 (1.9) -[[zunda]]
   * 強いにわか雨を追加しました。halchanさんありがとうございます。http://halchan.org/diary/20030817.html#p02
 
   [%r[\s*\bheavy rain showers?\b\s*]i, '"強いにわか雨"'],
 
 
-* 2004-08-10 (1.12) -[zunda]
+* 2004-08-10 (1.12) -[[zunda]]
   * 検索エンジンが天気を見ないようにしました。検索エンジンにも天気を見せたい場合は、設定画面から設定してください。

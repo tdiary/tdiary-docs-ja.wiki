@@ -24,7 +24,7 @@ EOS
 
 tDiary 4.0以降をベースに説明します。4.0より前の場合は、rubygemにて [coderay](http://coderay.rubychan.de/)を導入してください。
 
-* 1. [プラグイン本体]を入手し、プラグイン用のパスへ配置してください。
+* 1. [[プラグイン本体]]を入手し、プラグイン用のパスへ配置してください。
 * 2. Gemfile.localに以下を記述します
 ```Ruby
 group :coderay do
@@ -75,7 +75,7 @@ rbenv exec bundle install --without coffee:memcached:redis:gfm:server:developmen
 
 ## 作者お勧め
 
-[append-css.rb] を利用し、適宜してください。例を記載しておきます。作者はcssが苦手なので手直しいただけると大変嬉しいです。
+[[append-css.rb]] を利用し、適宜してください。例を記載しておきます。作者はcssが苦手なので手直しいただけると大変嬉しいです。
 
 ```css
 div.CodeRay{
