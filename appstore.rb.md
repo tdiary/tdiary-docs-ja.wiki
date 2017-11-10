@@ -70,8 +70,8 @@ tdiary-contribのgemを利用している場合は、本プラグインも含ま
 contribを手動で利用している場合は以下の手順に従って下さい。
 
 1. appstore.rb と js/appstore.rb をダウンロードしてください。
- * [tdiary-contrib/plugin/appstore.rb](https://github.com/tdiary/tdiary-contrib/blob/master/plugin/appstore.rb)
- * [tdiary-contrib/js/appstore.js](https://github.com/tdiary/tdiary-contrib/blob/master/js/appstore.js)
+   - [tdiary-contrib/plugin/appstore.rb](https://github.com/tdiary/tdiary-contrib/blob/master/plugin/appstore.rb)
+   - [tdiary-contrib/js/appstore.js](https://github.com/tdiary/tdiary-contrib/blob/master/js/appstore.js)
 1. appstore.rbを、 tDiary のプラグインディレクトリ (misc/plugin) にコピーしてください。
 1. appstore.jsを、 tDiary のjavascriptディレクトリ (js) にコピーしてください。
 
