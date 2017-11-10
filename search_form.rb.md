@@ -40,7 +40,7 @@ button_name省略時には「Yahoo! 検索」が使われます。
 ### first_form
 fromタグの直後に挿入したい文字列(省略可)
 ### last_form
-</from>タグの直前に挿入したい文字列(省略可)
+`</from>`タグの直前に挿入したい文字列(省略可)
 
 button_name(省略値は「Search」)やsize、default_textは他のプラグインと同じです。
 

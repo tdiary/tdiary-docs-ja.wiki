@@ -16,7 +16,7 @@
 ### tDiary スタイルの場合
 
 ```
-<%! appstore_detail 'http://itunes.apple.com/jp/app/ibooks/id364709193?mt=8' %>
+`<%! appstore_detail 'http://itunes.apple.com/jp/app/ibooks/id364709193?mt=8' %>`
 ```
 
 ## DESCRIPTION (説明)
@@ -38,7 +38,7 @@ Wiki スタイルの場合
 tDiary スタイルの場合
 
 ```
-<%! appstore_detail 'itunes.apple.com 内のアプリケーション紹介URL' %>
+`<%! appstore_detail 'itunes.apple.com 内のアプリケーション紹介URL' %>`
 ```
 
 ### パラメータ

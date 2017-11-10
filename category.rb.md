@@ -9,7 +9,7 @@
 
 ダメな例：今日は良い天気 [hoge]
 
-カテゴリ一覧を表示するには「<%=category_list%>」または「<%=category_dropdown_list%>」をヘッダやフッタなどに記述する。
+カテゴリ一覧を表示するには「`<%=category_list%>`」または「`<%=category_dropdown_list%>`」をヘッダやフッタなどに記述する。
 
 # 備考
 [設定可][セキュア可]

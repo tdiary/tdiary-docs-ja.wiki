@@ -18,9 +18,9 @@
 ### tDiary スタイルの場合
 
 ```
-<%! flickr 65023466 %>
-<%! flickr 65023466, 'square' %>
-<%! flickr_right 65023466, 'square' %>
+`<%! flickr 65023466 %>`
+`<%! flickr 65023466, 'square' %>`
+`<%! flickr_right 65023466, 'square' %>`
 ```
 
 ## DESCRIPTION (説明)
@@ -39,9 +39,9 @@ Wiki スタイルの場合
 tDiary スタイルの場合
 
 ```
-<%! flickr 写真ID, '写真サイズ' %>
+`<%! flickr 写真ID, '写真サイズ' %>`
 
-<%! flickr_right 写真ID, '写真サイズ' %>
+`<%! flickr_right 写真ID, '写真サイズ' %>`
 ```
 
 ### パラメータ

@@ -1,6 +1,6 @@
 # 概要
 
-* <head></head>内に以下のようなlinkタグを出力します。
+* `<head>``</head>`内に以下のようなlinkタグを出力します。
  <link rel="apple-touch-icon" href="./apple-webclip-icon.png">
 
 # 使い方

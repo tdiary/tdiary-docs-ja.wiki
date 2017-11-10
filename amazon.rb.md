@@ -3,28 +3,28 @@ ISBN番号から[Amazon.co.jp](http://www.amazon.co.jp/)にある該当商品へ
 
 # 使い方
 
-<%=isbn_image_left "asin", "comment"%>
+`<%=isbn_image_left "asin", "comment"%>`
 
 指定したISBNの書影をclass="left"で表示
 * asin:    ASINまたはISBN(必須)
 * comment: コメント(省略可)
 ----
-<%=isbn_image_right "asin", "comment"%>
+`<%=isbn_image_right "asin", "comment"%>`
 
 指定したISBNの書影をclass="right"で表示
 * asin:    ASINまたはISBN(必須)
 * comment: コメント(省略可)
 ----
-<%=isbn_image "asin", "comment"%>
+`<%=isbn_image "asin", "comment"%>`
 指定したISBNの書影をclass="amazon"で表示
 * asin:    ASINまたはISBN(必須)
 * comment: コメント(省略可)
 ----
-<%=isbn_detail "asin"%>
+`<%=isbn_detail "asin"%>`
 (tDiary 2.2以降)指定したISBNの書籍情報を、書影付きで詳しく表示。表示されるのは、タイトル、著者、出版社、価格。
 * asin:    ASINまたはISBN(必須)
 ----
-<%=isbn "asin", "comment"%>
+`<%=isbn "asin", "comment"%>`
 
 amazonにアクセスしない簡易バージョン。セキュアモード(レンタルtDiaryなど)で使えるのはこれだけです。
 * asin:    ASINまたはISBN(必須)
@@ -40,7 +40,7 @@ ASINとはアマゾン独自の商品管理IDです。
 
 それぞれ商品画像が見つからなかった場合は
 
-<a href="amazonのページ">商品名</a>
+`<a href="amazonのページ">`商品名`</a>`
 
 のように商品名を表示します。
 コメントが記述されている場合は商品名がコメントの内容に変わります。

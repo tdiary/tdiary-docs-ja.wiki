@@ -4,11 +4,11 @@
 オプションを指定することで，サイト名を付加したり，見出しから不要な文字列を削除することができる．
 
 # 使い方
-・<%=news 'URL', 'HEADING'%>
+・`<%=news 'URL', 'HEADING'%>`
 
-・<%=ref 'URL', 'HEADING'%>
+・`<%=ref 'URL', 'HEADING'%>`
 
-・<%=via 'URL', 'HEADING'%>
+・`<%=via 'URL', 'HEADING'%>`
 
 URL：参照したいページのURL． 
 

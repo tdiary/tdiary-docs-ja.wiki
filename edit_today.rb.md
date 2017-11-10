@@ -7,7 +7,7 @@
 設定画面にて、リンク文字列を変更することができます。画像ファイルが用意できれば、単なる文字列だけでなくアイコンにすることも可能です。
 
 例:
-<img src='icons/edit.png' alt='この日を編集' width='15' height='15'>
+`<img src='icons/edit.png' alt='この日を編集' width='15' height='15'>`
 
 リンク文字列のデザインは、CSSにてspan.edit-todayのクラス定義の変更でできます。append-css.rbを使うと良いでしょう。
 

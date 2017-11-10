@@ -9,9 +9,9 @@ title_list.rbでは日付にリンクが貼られるだけでしたが、title_l
 
 ヘッダかフッタに記述します 
 
-日付が昇順の場合-----<%= title_link %>
+日付が昇順の場合-----`<%= title_link %>`
 
-日付が降順の場合-----<%= title_link(true) %>
+日付が降順の場合-----`<%= title_link(true) %>`
 
 とします。
 

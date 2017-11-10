@@ -21,11 +21,11 @@
 
 ```
 # コチラは古い記法です
-<%! instagr 'Instagram短縮URL', 'サイズ指定' %>
+`<%! instagr 'Instagram短縮URL', 'サイズ指定' %>`
 
 # 以下のどちらかを推奨します
-<%! instagram 'Instagram短縮URL', 'サイズ指定' %>
-<%! instagram 'InstagramURL中の文字列(捕捉2に記載します)', '幅(整数値)指定', '高さ(整数値)指定'%>
+`<%! instagram 'Instagram短縮URL', 'サイズ指定' %>`
+`<%! instagram 'InstagramURL中の文字列(捕捉2に記載します)', '幅(整数値)指定', '高さ(整数値)指定'%>`
 ```
 
 

@@ -4,7 +4,7 @@
 
 # 記法
 記法に関しては == [Markdown 文法紹介](http://unmovabletype.org/archives/2004/08/markdown_syntax.html) == を参照してください。
-tDiary での拡張として # が <h3> に ## が <h4> になります。セクションの区切りは # で行います[stainless steel pipes](http://www.metline-pipefittings.in/stainless-steel-seamless-welded-coiled-capillary-tubing-pipes/)。
+tDiary での拡張として # が `<h3>` に ## が `<h4>` になります。セクションの区切りは # で行います[stainless steel pipes](http://www.metline-pipefittings.in/stainless-steel-seamless-welded-coiled-capillary-tubing-pipes/)。
 tDiaryのプラグインを呼び出すには、にょろカッコ二つで囲みます。
  {{amazon '4906470068'}}
 

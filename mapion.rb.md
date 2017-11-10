@@ -4,7 +4,7 @@ http://tdiary-users.sourceforge.jp/cgi-bin/wiki.cgi?mycmd=edit&mypage=mapion%2Er
 [Mapion](http://www.mapion.co.jp/)を使って、地図上の特定の場所へのリンクを生成します。緯度と経度の情報が必要です。もちろん、日本専用。
 
 # 使い方
-<%=map_link el, nl%>
+`<%=map_link el, nl%>`
 
 ### el
 東経。「時/分/秒」の形式の文字列。秒は小数点以下3桁まで指定可能
