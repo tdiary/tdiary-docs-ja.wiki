@@ -4,7 +4,7 @@
 # 使い方
 サイドバーなどに以下のように記述します。
 
- <%=recent_rss 'url', max, cache_time %>
+    <%=recent_rss 'url', max, cache_time %>
 
 * url: RSSファイルのURLを文字列で指定します
 * max: 表示する最大アイテム数。省略時は5

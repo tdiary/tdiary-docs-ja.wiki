@@ -18,7 +18,7 @@
 それぞれ tDiary の設定画面に入力することで，プラグインを有効にできます．
 
 # 使い方
- <%=tweet_quote '<tweet_id>')%>
+    <%=tweet_quote '<tweet_id>')%>
 
 # 備考
 設定可

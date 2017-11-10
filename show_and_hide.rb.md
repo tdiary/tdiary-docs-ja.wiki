@@ -33,9 +33,9 @@ show_and_hide.rs は、ネタバレを含むような文章を隠して、リン
 tDiary3.0以降でないと動作しません。
 
 * **注意点**([[netabare.rb]]からの引用です。)
-  * JavaScriptに対応していない(またはオフにした)ブラウザで見た場合ネタバレ文章を見ることができなくなります。HTMLソースを直接見れば読むことが可能です。
-  * スタイルシートに対応していないブラウザで見た場合、ネタバレ文章が丸見えになります。(^^; 
-  * **以上のことから、あくまで「人に読まれる日記を書く」という意識を持つようにし、このプラグインを過信して、あまりにとんでもない内容を書かないように注意してください。**
+    * JavaScriptに対応していない(またはオフにした)ブラウザで見た場合ネタバレ文章を見ることができなくなります。HTMLソースを直接見れば読むことが可能です。
+    * スタイルシートに対応していないブラウザで見た場合、ネタバレ文章が丸見えになります。(^^; 
+    * **以上のことから、あくまで「人に読まれる日記を書く」という意識を持つようにし、このプラグインを過信して、あまりにとんでもない内容を書かないように注意してください。**
 
 ```
 {{appstore_detail 'ネタバレ文章', 'リンク or ボタンに表示する文字列', 
@@ -66,12 +66,12 @@ tDiary スタイルの場合
 * 例
 ```
 pre.show_and_hide {
-   order-radius: 20px 20px 20px 20px;
-   -moz-border-radius: 20px 20px 20px 20px;
-   -webkit-border-radius: 20px 20px 20px 20px;
-   padding: 20px;
-   margin: 10px;
-   background-color: #FAFAFA;
+    order-radius: 20px 20px 20px 20px;
+    -moz-border-radius: 20px 20px 20px 20px;
+    -webkit-border-radius: 20px 20px 20px 20px;
+    padding: 20px;
+    margin: 10px;
+    background-color: #FAFAFA;
 }
 ```
 
@@ -113,7 +113,7 @@ GPL で配布しています。
 
 ```
 def netabare(str, title = '続きを読む（！ネタバレを含みます！）', type = 'link')
-  show_and_hide(str, title, type)
+    show_and_hide(str, title, type)
 end
 ```
 

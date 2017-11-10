@@ -4,16 +4,16 @@ BlogKitに含まれる、BlogKit専用のカテゴリ作成プラグインです
 # 使い方
 BlogKitでは，記事のタイトルでその記事のカテゴリを指定します．カテゴリ名を [ ] で囲んで指定します。
 
- [BlogKit] カテゴリ機能を導入しました
+    [BlogKit] カテゴリ機能を導入しました
 
 このように書くと，実際に記事を表示する際に [BlogKit] の部分がカテゴリ表示画面へのリンクへ自動的に変換されます．一つの記事にいくつでもカテゴリを指定することができます。
 
 # 備考
 サイドバーなどにカテゴリに関連する情報を表示させたい場合は，[ヘッダ・フッタ](header.rb)でヘッダやフッタに次のような設定を追加しましょう。
 
- <div class="sidemenu">Category: </div>
- <%=blog_category_form%>
- <%=blog_category_entry%>
+    <div class="sidemenu">Category: </div>
+    <%=blog_category_form%>
+    <%=blog_category_entry%>
 
 ## blog_category_form 
 表示するカテゴリを選択できるドロップダウンリストを表示します。

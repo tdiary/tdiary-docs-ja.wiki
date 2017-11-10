@@ -21,38 +21,38 @@ http://farm8.staticflickr.com/7246/7783443576_068d3d3901_o.png
 
 * セキュア環境でも動作します
 * カレンダーの配色を変更したい場合
-  * [tdiary-contrib](https://github.com/tdiary/tdiary-contrib)からjquery_ui_themeプラグインを取得し、配置してください
-  * [設定]-[jQuery UI Theme]からテーマを指定してください
-  * テーマは http://jqueryui.com/themeroller/ から好みのものを選び、アルファベット小文字で指定してください
-  * デフォルトは **base** です
+    * [tdiary-contrib](https://github.com/tdiary/tdiary-contrib)からjquery_ui_themeプラグインを取得し、配置してください
+    * [設定]-[jQuery UI Theme]からテーマを指定してください
+    * テーマは http://jqueryui.com/themeroller/ から好みのものを選び、アルファベット小文字で指定してください
+    * デフォルトは **base** です
     * http://jqueryui.com/download/?themeParams=%3Fctl%3Dthemeroller#stable-themes から引用
 
- 1.8.22 Themes: 
-   base, 
-   black-tie, 
-   blitzer, 
-   cupertino, 
-   dark-hive, 
-   dot-luv, 
-   eggplant, 
-   excite-bike, 
-   flick, 
-   hot-sneaks, 
-   humanity, 
-   le-frog, 
-   mint-choc, 
-   overcast, 
-   pepper-grinder, 
-   redmond, 
-   smoothness, 
-   south-street, 
-   start, 
-   sunny, 
-   swanky-purse, 
-   trontastic, 
-   ui-darkness, 
-   ui-lightness, 
-   vader. 
+    1.8.22 Themes: 
+    base, 
+    black-tie, 
+    blitzer, 
+    cupertino, 
+    dark-hive, 
+    dot-luv, 
+    eggplant, 
+    excite-bike, 
+    flick, 
+    hot-sneaks, 
+    humanity, 
+    le-frog, 
+    mint-choc, 
+    overcast, 
+    pepper-grinder, 
+    redmond, 
+    smoothness, 
+    south-street, 
+    start, 
+    sunny, 
+    swanky-purse, 
+    trontastic, 
+    ui-darkness, 
+    ui-lightness, 
+    vader. 
 
 # その他
 

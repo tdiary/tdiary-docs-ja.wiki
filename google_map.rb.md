@@ -21,13 +21,13 @@ GoogleMapを埋め込みます。GoogleでのAPIキー等は不要です。
 
 ## 緯度、経度を指定する場合
 
- {{google_map '36.695952', '137.213677'}}
- <%= google_map '36.695952', '137.213677' %>
+    {{google_map '36.695952', '137.213677'}}
+    <%= google_map '36.695952', '137.213677' %>
 
 ## 住所または地名を指定する場合
 
- {{google_geomap '羽田空港'}}
- <%= google_geomap '羽田空港' %>
+    {{google_geomap '羽田空港'}}
+    <%= google_geomap '羽田空港' %>
 
 ## オプションを追加する場合
 
@@ -45,27 +45,27 @@ GoogleMapを埋め込みます。GoogleでのAPIキー等は不要です。
 ||! :overview || オーバービュー領域を右隅に表示します。表示させたい場合は :overview => true と指定してください。
 
 * :type には下記を指定可能です。{{fn 'http://code.google.com/intl/ja/apis/maps/documentation/javascript/introduction.html#MapOptions'}}
- :ROADMAP   displays the normal, default 2D tiles of Google Maps.
- :SATELLITE displays photographic tiles.
- :HYBRID    displays a mix of photographic tiles and a tile layer for prominent features (roads, city names).
- :TERRAIN   displays physical relief tiles for displaying elevation and water features (mountains, rivers, etc.).
+    :ROADMAP   displays the normal, default 2D tiles of Google Maps.
+    :SATELLITE displays photographic tiles.
+    :HYBRID    displays a mix of photographic tiles and a tile layer for prominent features (roads, city names).
+    :TERRAIN   displays physical relief tiles for displaying elevation and water features (mountains, rivers, etc.).
 
 
 ### オプション付きの使用例1
 
 * 本当は一行です。
 
- {{google_map '36.695952', '137.213677', :title => '富山市役所', 
-  :html => '<a href="http://www3.city.toyama.toyama.jp/machikado/genre/g13_s.asp?0009">展望台</a>いってきました', 
-  :zoom => 10, :width => 400, :height => 300}}
+    {{google_map '36.695952', '137.213677', :title => '富山市役所', 
+    :html => '<a href="http://www3.city.toyama.toyama.jp/machikado/genre/g13_s.asp?0009">展望台</a>いってきました', 
+    :zoom => 10, :width => 400, :height => 300}}
 
 ### オプション付きの使用例2
 
 * 本当は一行です。
 
- {{google_geomap 'フューチャーシティファボーレ', :zoom => 14, 
- :title => 'ファボーレ!', :html => '<a href="http://www.favore.jp/">アル・プラザ富山と100の専門店<br/>フューチャー シティー『ファボーレ』</a>', 
- :width => 500, :height => 500}}
+    {{google_geomap 'フューチャーシティファボーレ', :zoom => 14, 
+    :title => 'ファボーレ!', :html => '<a href="http://www.favore.jp/">アル・プラザ富山と100の専門店<br/>フューチャー シティー『ファボーレ』</a>', 
+    :width => 500, :height => 500}}
 
 http://farm2.static.flickr.com/1263/5122766352_f11ffd2bb7.jpg
 
@@ -73,8 +73,8 @@ http://farm2.static.flickr.com/1263/5122766352_f11ffd2bb7.jpg
 
 * 本当は一行です。
 
- {{google_map '36.6971', '137.2135', :zoom => 14, 
- :title => 'とやましやくしょ', :width => 500, :height => 500, :overview => true}}
+    {{google_map '36.6971', '137.2135', :zoom => 14, 
+    :title => 'とやましやくしょ', :width => 500, :height => 500, :overview => true}}
 
 http://farm7.static.flickr.com/6205/6116056737_cd45a47728_o.png
 
@@ -82,9 +82,9 @@ http://farm7.static.flickr.com/6205/6116056737_cd45a47728_o.png
 
 * 以下のようにスタイルシートで位置を調整可能です。
 
- div.gmap {
-   margin-left: 2em;
- }
+    div.gmap {
+    margin-left: 2em;
+    }
 
 
 # 注意

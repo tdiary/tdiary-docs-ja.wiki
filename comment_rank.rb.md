@@ -2,7 +2,7 @@
 ツッコミの数でランキング
 
 # 使い方
- <%= comment_rank(max,'sep','except') %>
+    <%= comment_rank(max,'sep','except') %>
 ### max
 最大表示数(未指定時:5)
 ### sep
@@ -10,11 +10,11 @@
 ### except
 無視する名前(いくつもある場合は,で区切って並べる)
 
- 簡単な使い方
- <%= comment_rank %>
+    簡単な使い方
+    <%= comment_rank %>
 
- 複数の except の指定
- <%= comment_rank(5,' ','hoge','fuga') %>
+    複数の except の指定
+    <%= comment_rank(5,' ','hoge','fuga') %>
 # 備考
 [セキュア可]
 

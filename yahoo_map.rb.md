@@ -9,20 +9,20 @@
 
 ## 日記本文での使い方
 
- {{yahoo_map lat, long}}
- {{yahoo_map lat, long, :size => size}}
- {{yahoo_map lat, long, :layer => layer}}
- {{yahoo}_map lat, long, :size => size, :layer => layer}}
- 
- lat: 緯度、数値は10進数表記
- long: 経度、数値は10進数表記
+    {{yahoo_map lat, long}}
+    {{yahoo_map lat, long, :size => size}}
+    {{yahoo_map lat, long, :layer => layer}}
+    {{yahoo}_map lat, long, :size => size, :layer => layer}}
+    
+    lat: 緯度、数値は10進数表記
+    long: 経度、数値は10進数表記
 
 緯度経度はYahoo!地図のURLに含まれています。測地系は世界測地系です。Yahoo!地図のURLをそのまま使う場合は気する必要ありません。
 
 以下オプション
 
- layer: 地図の縮尺。1〜20段階を指定できます。1が広域、20が詳細にあたります。デフォルトは17です。
- size: 地図を表示するサイズ。'small', 'medium', 'large' のいずれかを指定できます。
+    layer: 地図の縮尺。1〜20段階を指定できます。1が広域、20が詳細にあたります。デフォルトは17です。
+    size: 地図を表示するサイズ。'small', 'medium', 'large' のいずれかを指定できます。
 
 # その他
 任意の場所に設置できますが、実際のスクリプトはヘッダとフッタに展開されます。

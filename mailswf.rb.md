@@ -6,9 +6,9 @@ Flashを利用したメールアドレス表示プラグインです。
 以下未着手。
 
 # 使い方
- <%=hoge('fuga','geho')%>
- fuga: ふがの値
- geho: げほの値
+    <%=hoge('fuga','geho')%>
+    fuga: ふがの値
+    geho: げほの値
 など
 
 # 備考

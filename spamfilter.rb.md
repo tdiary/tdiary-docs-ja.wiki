@@ -11,16 +11,16 @@
 
 URIの場合、英数字から構成されるので1文字1バイトとなります。例えば
 
- http://www.example.com
+    http://www.example.com
 
 の場合は22バイトとなります。
 
 ## 以下に列挙されたパターンを使って構成されるパターンにマッチするURIを含むツッコミはspamとみなす。実際に使用されるパターンについてはupdate_configメソッドを参照。
 
 spamと見なすURIに含まれる文字列を指定します。文字列を指定するときはhttp等のスキームの指定は必要ありません。例えばhttp://www.example.comというURIを含むツッコミをspamと判定する場合は
- example
+    example
 や
- example.com
+    example.com
 等と指定します。
 
 ## ツッコミ本文が以下に列挙されたパターンにマッチする場合はspamとみなす。
@@ -31,9 +31,9 @@ spamと見なすURIに含まれる文字列を指定します。文字列を指�
 ## ツッコミのメールアドレスが以下に列挙されたパターンにマッチする場合はspamとみなす。
 
 spamと見なすメールアドレスに含まれる文字列を指定します。URIの場合と違って自動で展開されません。例えばadmin@example.comというメールアドレスを指定したツッコミをspamと判定する場合は
- example
- example.com
- admin@example.com
+    example
+    example.com
+    admin@example.com
 のいずれかを指定します。
 
 ## ツッコミのメールアドレスのチェックにURI用のパターンを使用する。

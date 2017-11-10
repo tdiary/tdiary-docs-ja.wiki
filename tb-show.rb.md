@@ -4,7 +4,7 @@
 ## TrackBackアンカー
 日ごとのページには、受信したTrackBackの一覧が表示されます。個々のTrackBackには先頭にアンカーと呼ばれる文字が指定できます。なお、アンカーに以下の文字列を指定しておくと、テーマによってはアンカーが画像になります(ただし、TrackBack用画像アンカーに対応したテーマはほとんどありません)。
 
- <span class="tanchor">_</span>
+    <span class="tanchor">_</span>
 
 ## TrackBack表示方法
 最新もしくは月別表示の時に、TrackBackをどのように表示するかを指定できます。

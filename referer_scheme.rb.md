@@ -13,11 +13,11 @@
 * tdiary:http://tdiary.tdiary.net/ tDiary.net運営日誌
 * wiki:http://docs.tdiary.org/ja/ tDiaryドキュメント
 * ymd:http://www.example.com/diary/ 日記の例
-  * 続く日付っぽい文字列がよしなに変換されます http://kitaj.no-ip.com/tdiary/20031218.html#p02
+    * 続く日付っぽい文字列がよしなに変換されます http://kitaj.no-ip.com/tdiary/20031218.html#p02
 * tdiarynet:foo fooさんの日記
-  * (http://foo.tdiary.net/に展開されます)
+    * (http://foo.tdiary.net/に展開されます)
 * hatena:bar barさんの日記
-  * (http://d.hatena.ne.jp/bar/に展開されます)
+    * (http://d.hatena.ne.jp/bar/に展開されます)
 
 この例では、URLに日付が含まれれば、(YYYY-MM-DD)という形式で追加します。
 
@@ -36,10 +36,10 @@ tdiarynet:やhatena:で始まるURLは、
 # メタ・スキームの作り方
 リンク元置換リストのURLの正規表現の文字列に対して、/^(\w+):/という正規表現で一致する文字列がメタ・スキームとして検出されます。
 
- def scheme_スキーム名( url, name )
-   :
-   yield( url_variants, name_variants )
-   :
- end
+    def scheme_スキーム名( url, name )
+    :
+    yield( url_variants, name_variants )
+    :
+    end
 
 という@conf.referer_tableの特異メソッドをイテレータとして定義しておけば、置換リストの記述に応じてこのメソッドが呼ばれます。urlには「メタ・スキーム名:」を除いた正規表現が渡されることに注意してください。

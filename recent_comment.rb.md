@@ -4,7 +4,7 @@
 # 使い方
 日記のヘッダかフッタに以下のように記述します。
 
- <%=recent_comment max, 'sep', 'form', 'except'%>
+    <%=recent_comment max, 'sep', 'form', 'except'%>
 
 ### max
 最大表示数(未指定時-3)
@@ -18,19 +18,19 @@
 # 使用例
 
 デフォルトのままでよければこれでOK
- <%= recent_comment %> 
+    <%= recent_comment %> 
 
 5件表示する
- <%= recent_comment 5 %> 
+    <%= recent_comment 5 %> 
 
 改行を入れて5件表示する
- <%= recent_comment 5, '<br>' %> 
+    <%= recent_comment 5, '<br>' %> 
 
 さらに日付の書式を設定
- <%= recent_comment 5, '<br>', '(%m-%d %H:%M)' %> 
+    <%= recent_comment 5, '<br>', '(%m-%d %H:%M)' %> 
 
 自分のツッコミを表示したくないとき
- <%= recent_comment 5, '<br>', '(%m-%d %H:%M)', 'ほげ' %> 
+    <%= recent_comment 5, '<br>', '(%m-%d %H:%M)', 'ほげ' %> 
 
 
 # 備考

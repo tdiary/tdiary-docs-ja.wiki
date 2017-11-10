@@ -24,5 +24,5 @@
 
 # 備考
 * 利用するには、[JSON library for Ruby](http://rubyforge.org/projects/json/) または、RubyGemsの[json](http://flori.github.com/json/)が必要です。
-  * [JSON library for Ruby](http://rubyforge.org/projects/json/) を利用を利用する場合は、misc/lib以下に配置してください
+    * [JSON library for Ruby](http://rubyforge.org/projects/json/) を利用を利用する場合は、misc/lib以下に配置してください
 [セキュア不可]

@@ -34,7 +34,7 @@ http://www.youtube.com/watch?v=ixQ4ayyqB5g をご覧ください。
 * textarea最後の行のみに反応します、と書いたほうがいいかな・・・
 * Firefox, Google Chromeでは動作を確認しています。
 * IE の場合は、補完候補がキャレット位置に出ず、textareaの底に張り付くスタイルとなります。
-  * 同梱している[caretposition.js](http://akiroom.github.com/caretposition.js/)の仕様です・・・orz
+    * 同梱している[caretposition.js](http://akiroom.github.com/caretposition.js/)の仕様です・・・orz
 * その他のブラウザでは動作確認していません。
-  * Operaはおかしな表示になるようです。
- 
+    * Operaはおかしな表示になるようです。
+    

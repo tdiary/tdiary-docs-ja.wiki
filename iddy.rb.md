@@ -17,7 +17,7 @@
 # 使い方
 サイドバーなどで以下のように指定する。
 
- <%=iddy 'iddyのアカウント'%>
+    <%=iddy 'iddyのアカウント'%>
 
 # 備考
 [セキュア不可]
@@ -25,8 +25,8 @@
 # その他
 append-css.rbなどを使って、以下のようなスタイルシートを設定するのが吉でしょう。
 
- div.iddy { text-align: center; }
- div.iddy img { border-width: 0px; }
- div.iddy span { display: block; }
- div.iddy span.iddy-mail { font-size: 80%; }
- span.iddy-powered { font-size: 50%; color: #888; }
+    div.iddy { text-align: center; }
+    div.iddy img { border-width: 0px; }
+    div.iddy span { display: block; }
+    div.iddy span.iddy-mail { font-size: 80%; }
+    span.iddy-powered { font-size: 50%; color: #888; }

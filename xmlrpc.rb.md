@@ -26,7 +26,7 @@ index.rbを設置したディレクトリにrsd.xmlというファイルを作�
 
 あとはblogger API/metaWeblog API/MovableType APIに対応したツールからアクセスします。たとえばubicast BloggerだとXMl-RPCエンドポイントという設定にはxmlrpc.rbのURLを指定します。
 
-  (MovableTypeの場合) http://<youdomain>/<path>/mt-xmlrpc.cgi
-  (xmlrpc.rbの場合)   http://<youdomain>/<path>/xmlrpc.rb
+    (MovableTypeの場合) http://<youdomain>/<path>/mt-xmlrpc.cgi
+    (xmlrpc.rbの場合)   http://<youdomain>/<path>/xmlrpc.rb
 
 rsd.xmlに対応したクライアントならサイトのトップページのURLを指定すればOKです。

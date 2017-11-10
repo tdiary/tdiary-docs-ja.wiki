@@ -21,21 +21,21 @@
 
 ## フォロー用ボタンの配置
 
- <%=follow_button 'username''%>
- {{follow_button 'username'}}
+    <%=follow_button 'username''%>
+    {{follow_button 'username'}}
 
 ## tweetbox の配置
 
- <%=tweet_box 'label', 'contents'%>
- {{tweet_box 'label', 'contents'}}
+    <%=tweet_box 'label', 'contents'%>
+    {{tweet_box 'label', 'contents'}}
 
 ### 引数
 
 || label || tweetbox上部に表示される文字列です。省略可。
 || contents || tweetboxへ事前に入力されている文字列です。ハッシュタグや特定ユーザ名等を指定する使い方が可能です。省略可。
 
- 例
- {{tweet_box 'tdiary.org 向けつぶやき', '#tDiary'}}
+    例
+    {{tweet_box 'tdiary.org 向けつぶやき', '#tDiary'}}
 
 # 備考
 
@@ -44,4 +44,4 @@
 # その他
 
 * 登録されているURL以外のtDiaryでConsumer Keyを利用すると、しばらくはhovercardsは使えますがそのうち使えなくなります。ローカルに配置しているtDiaryの場合は、以下を参考にしてみてください。(未検証)
-  * http://thomasbillenstein.com/jTweetsAnywhere/registration-details-and-local-server-setup/
+    * http://thomasbillenstein.com/jTweetsAnywhere/registration-details-and-local-server-setup/

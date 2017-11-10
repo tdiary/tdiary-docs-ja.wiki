@@ -8,17 +8,17 @@
 
 ## 設定オプション (tdiary.confで指定)
 ### @options['makerss.file']
- 作成するRSSファイルのローカルパス (無指定時は'index.rdf')
+    作成するRSSファイルのローカルパス (無指定時は'index.rdf')
 ### @options['makerss.url']
- RSSのURL(デフォルトは「日記のURL + index.rdf」)
+    RSSのURL(デフォルトは「日記のURL + index.rdf」)
 ### @options['makerss.suffix']
- ツッコミ入りRSSのタイトル末尾に付加する文字列(「〜(ツッコミ入り)」のように補足するため)
+    ツッコミ入りRSSのタイトル末尾に付加する文字列(「〜(ツッコミ入り)」のように補足するため)
 ### @options['makerss.no_comments.file']
- 作成するツッコミ抜きRSSファイルのローカルパス (無指定時は'no_comments.rdf')
+    作成するツッコミ抜きRSSファイルのローカルパス (無指定時は'no_comments.rdf')
 ### @options['makerss.no_comments.url']
- ツッコミ抜きRSSのURL(無指定時は「日記の URL + no_comments.rdf」)
+    ツッコミ抜きRSSのURL(無指定時は「日記の URL + no_comments.rdf」)
 ### @options['makerss.no_comments.suffix']
- ツッコミ抜きRSSのタイトル末尾に付加する文字列(無指定時は「(without comments)」)
+    ツッコミ抜きRSSのタイトル末尾に付加する文字列(無指定時は「(without comments)」)
 
 その他のオプションは設定ページにて変更できます。
 

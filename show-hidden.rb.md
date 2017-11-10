@@ -17,21 +17,21 @@ edit_today.rbプラグインを有効にしている場合は、横に直接編�
 
 ## ソース
 
- # show-hidden.rb $Revision: 1.2 $
- #
- # 非表示にした記事の一覧を設定画面に表示する。
- #
- # プラグインを有効にすると設定画面から使用出来るようになります。
- #
- # Copyright (c) 2005 MORIOKA Toru <vette@mail.ne.jp>
- # Distributed under the GPL
- #
- add_conf_proc( 'Show hidden', 'Show Hidden' ) do
- 
+    # show-hidden.rb $Revision: 1.2 $
+    #
+    # 非表示にした記事の一覧を設定画面に表示する。
+    #
+    # プラグインを有効にすると設定画面から使用出来るようになります。
+    #
+    # Copyright (c) 2005 MORIOKA Toru <vette@mail.ne.jp>
+    # Distributed under the GPL
+    #
+    add_conf_proc( 'Show hidden', 'Show Hidden' ) do
+    
     limit = 40
     cgi = CGI::new
     def cgi.referer; nil; end
- 
+    
     result = ''
     catch( :exit ) {
         @years.keys.sort.reverse_each do |year|
@@ -41,7 +41,7 @@ edit_today.rbプラグインを有効にしている場合は、横に直接編�
                 m.diaries.keys.sort.reverse_each do |date_str|
                     next if m.diaries[date_str].visible?
                     title = m.diaries[date_str].title.gsub( /<[^>]*>/, '' )
- 
+    
                     result << %Q|<li><a href="#{@index}#{anchor date_str}">#{date_str}&nbsp;:&nbsp;#{@conf.shorten( title, limit )}</a>|
                     if defined?(edit_today_link)
                         result << %Q|&nbsp;#{edit_today_link(Date.parse(date_str), "")}|
@@ -51,7 +51,7 @@ edit_today.rbプラグインを有効にしている場合は、横に直接編�
             end
         end
     }
- 
+    
     <<-HTML
     <h3 class="subtitle">説明</h3>
     #{"<p>非表示の記事一覧を表示します。<br>"}
@@ -61,4 +61,4 @@ edit_today.rbプラグインを有効にしている場合は、横に直接編�
     #{result}
     </ul>
     HTML
- end
+    end

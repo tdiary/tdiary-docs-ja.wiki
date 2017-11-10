@@ -2,7 +2,7 @@
 最近のトラックバックをリストアップするプラグインです。
 
 # 使い方
- <%=recent_trackback3%>
+    <%=recent_trackback3%>
 をヘッダなどに書く。
 
 tdiary.conf に設定できるオプションは以下のとおり。

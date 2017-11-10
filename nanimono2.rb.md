@@ -3,7 +3,7 @@ nanimono2.rb は tDiary に [slashdot.jp っぽい「ナニモノ」](http://sla
 
 # 使い方
 まず、nanimono2.rb をインストールしてください。
- <%= nanimono2 %>
+    <%= nanimono2 %>
 と埋めこんだ場所に「どんな」「なに」「集団」が結合された文が表示されます。
 
 # 備考
@@ -15,7 +15,7 @@ nanimono2.rb を misc/plugin に入れてください。ここに入れると[�
 
 ### ナニモノの表示
 ナニモノの文を表示したい場所に、
- <%= nanimono2 %>
+    <%= nanimono2 %>
 と入力してください。
 
 以上。

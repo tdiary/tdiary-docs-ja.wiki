@@ -7,7 +7,7 @@
 
 日記の個別ページにて、AMP対応ページへのリンクをheadタグ内に出力します。AMP対応のリンクは、日記URLの末尾に ?plugin=amp というクエリを付与したものになります。
 
- <link rel="amphtml" href="http://example.com/20170101.html?plugin=amp">
+    <link rel="amphtml" href="http://example.com/20170101.html?plugin=amp">
 
 AMP対応ページにアクセスすると、AMP仕様に対応した日記ページを出力します。
 

@@ -14,10 +14,10 @@ emptDiaryスタイルでは、プラグインの引数の中の空白を無視�
 
 下記のようなプラグインを使えば、preタグを挿入できるでしょう。
 
- def pre (text, escape = true, attr='')
-   attr = ' ' + attr unless attr.empty?
-   "<pre#{attr}>#{escape ? CGI::escapeHTML(text) : text}</pre>" 
- end
+    def pre (text, escape = true, attr='')
+    attr = ' ' + attr unless attr.empty?
+    "<pre#{attr}>#{escape ? CGI::escapeHTML(text) : text}</pre>" 
+    end
 
 
 
@@ -27,7 +27,7 @@ emptdiary_style.rbファイルを、tdiary/ディレクトリにコピーして�
 tdiary/ディレクトリは、tdiary.rbファイルのあるトップディレクトリの下にあります。
 そして、tdiary.confに以下の行を書いてください。
 
-  @style = 'emptDiary'
+    @style = 'emptDiary'
 
 # emptDiaryスタイルの文法
 
@@ -47,19 +47,19 @@ emptDiaryスタイルでは、上記のルールに加えて、
 
 つまり、pre.rbを使って、
 
-  セクションタイトル
-  <p>セクションの内容</p>
-  <%=pre <<'_PRE'
-  #include <stdio.h>
-  
-  /* 上記は空白行 */
-  int
-  main (int argc, char *argv[])
-  {
+    セクションタイトル
+    <p>セクションの内容</p>
+    <%=pre <<'_PRE'
+    #include <stdio.h>
+    
+    /* 上記は空白行 */
+    int
+    main (int argc, char *argv[])
+    {
     puts ("Hello world.");
-  }
-  _PRE
-  %>
+    }
+    _PRE
+    %>
 
 などというセクションを作ることができます。
 不等号やアンパーサンドの実体参照への変換は、

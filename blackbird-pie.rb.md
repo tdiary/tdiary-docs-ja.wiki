@@ -2,11 +2,11 @@
 
 引数はidまたはURL
 
- {{blackbird_pie "13456198135"}}
+    {{blackbird_pie "13456198135"}}
 
- {{bbp "http://twitter.com/smallstyle/status/13456198135"}}
+    {{bbp "http://twitter.com/smallstyle/status/13456198135"}}
 
- {{twitter_quote "http://twitter.com/smallstyle/status/13456198135"}}
+    {{twitter_quote "http://twitter.com/smallstyle/status/13456198135"}}
 
 
 # 記事

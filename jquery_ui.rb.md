@@ -12,5 +12,5 @@ tDiary 3.0.2以降をサポートします。
 # その他
 
 * 以下のプラグインは、本プラグインを有効にしないと動作しません。
-  * [[datepicker.rb]]
-  * [[category_autocomplete.rb]]
+    * [[datepicker.rb]]
+    * [[category_autocomplete.rb]]

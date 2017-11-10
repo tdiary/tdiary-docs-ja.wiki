@@ -4,23 +4,23 @@
 # 使い方
 ヘッダやフッタに以下の1行を記述します。
 
- <%=title_list%>
+    <%=title_list%>
 
 表示は古い順に並ぶので、それを逆にしたい場合は以下のように指定します。
 
- <%=title_list true%>
+    <%=title_list true%>
 
 # 備考
 サブタイトルリストを日記に埋め込む場合は、レイアウトを工夫しなければなりません。たとえばサイドバーに入れる場合、ヘッダには:
 
- <div class="main">
+    <div class="main">
 
 フッタには:
 
- </div>
- <div class="subtitle">
- <%=title_list%>
- </div>
+    </div>
+    <div class="subtitle">
+    <%=title_list%>
+    </div>
 
 のように指定します。
 

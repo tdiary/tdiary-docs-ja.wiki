@@ -11,9 +11,9 @@ mod_rewriteが使える環境で、セクションのパーマリンクを「201
 
 .htaccess などには以下のような記述してください。
 
- <IfModule mod_rewrite.c>
+    <IfModule mod_rewrite.c>
     RewriteEngine on
     RewriteRule ^([0-9\-]+)p?([0-9]*)\.html$ ?date=$1&p=$2 [L]
- </IfModule>
+    </IfModule>
 
 詳しい設定は mod_rewrite のマニュアルを参照してください。

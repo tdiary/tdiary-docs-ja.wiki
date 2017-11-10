@@ -13,7 +13,7 @@
 
 ## コマンドとして使う
 tDiary の CGI の実行権限で以下のように実行すると、既存の全ての日記のインデックスを作成します。
- ruby rast-register.rb [-p tdiary.rbのあるディレクトリ] [-c tdiary.confのあるディレクトリ]
+    ruby rast-register.rb [-p tdiary.rbのあるディレクトリ] [-c tdiary.confのあるディレクトリ]
 
 # 必要なもの
 
@@ -29,10 +29,10 @@ tDiary の CGI の実行権限で以下のように実行すると、既存の�
 # 必要なら #! のパスを変更します。
 # rast.rhtml と i.rast.rhtml を tDiary の skel/ ディレクトリにコピーします。
 # 自分の tDiary の好きな場所 (例えばヘッダ) に以下のようなフォームを加えてください。
- <form method="get" action="rast-search.rb" class="search">
- <input type="text" name="query" size="20" value="">
- <input type="submit" value="Search">
- </form>
+    <form method="get" action="rast-search.rb" class="search">
+    <input type="text" name="query" size="20" value="">
+    <input type="submit" value="Search">
+    </form>
 
 rast-search の検索対象は、日記本文、ツッコミ、TrackBack です。
 

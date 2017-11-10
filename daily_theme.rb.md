@@ -7,7 +7,7 @@ CSSに関する情報を出力するcss_tagを丸ごと上書きしているの�
 設定画面から日替わりで表示させたいテーマの名前を入力します。
 
 7個入力すると一週間単位でぐるぐる変化します。月単位で切り替えたい!という場合にはプラグインファイルの
- index = Time.now.yday % theme_list.size
+    index = Time.now.yday % theme_list.size
 という行のTime.now.ydayをTime.now.monに書き換えてください。
 
 # 備考

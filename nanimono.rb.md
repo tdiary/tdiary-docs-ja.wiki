@@ -3,7 +3,7 @@ nanimono.rb は tDiary に slashdot.jp っぽい「ナニモノ」を表示す�
 
 # 使い方
 まず、nanimono.rb をインストールしてください。
- <%= nanimono %>
+    <%= nanimono %>
 と埋めこんだ場所に「どんな」「なに」「集団」が結合された文が表示されます。
 
 # 備考
@@ -11,9 +11,9 @@ nanimono.rb は tDiary に slashdot.jp っぽい「ナニモノ」を表示す�
 ## Step: 辞書の作成 
 「どんな」「ナニ」「集団」の辞書を作成します。辞書は tdiary.conf に書きこみます。辞書は以下のような形式で記述します。
 
- @options['nanimono.donna']  = ['すばやい', '訓練された', 'オレンジ色']
- @options['nanimono.nani']   = ['アレゲ人間', '弱虫', '忍者']
- @options['nanimono.shudan'] = ['集団', '艦隊', 'チーム']
+    @options['nanimono.donna']  = ['すばやい', '訓練された', 'オレンジ色']
+    @options['nanimono.nani']   = ['アレゲ人間', '弱虫', '忍者']
+    @options['nanimono.shudan'] = ['集団', '艦隊', 'チーム']
 
 -「どんな」 は @options['nanimono.donna'] に格納されます。
 -「ナニ」は @options['nanimono.nani'] に格納されます。

@@ -52,12 +52,12 @@ http://itunes.apple.comまたはiTunesからコピー可能なURLです。
 
 ```
 a.appstore img {
-   order-radius: 20px 20px 20px 20px;
-   -moz-border-radius: 20px 20px 20px 20px;
-   -webkit-border-radius: 20px 20px 20px 20px;
-   box-shadow: 1px 4px 6px 1px #999999;
-   -moz-box-shadow: 1px 4px 6px 1px #999999;
-   -webkit-box-shadow: 1px 4px 6px 1px #999999;
+    order-radius: 20px 20px 20px 20px;
+    -moz-border-radius: 20px 20px 20px 20px;
+    -webkit-border-radius: 20px 20px 20px 20px;
+    box-shadow: 1px 4px 6px 1px #999999;
+    -moz-box-shadow: 1px 4px 6px 1px #999999;
+    -webkit-box-shadow: 1px 4px 6px 1px #999999;
 }
 ```
 

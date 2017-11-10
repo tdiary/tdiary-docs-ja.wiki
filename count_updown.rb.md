@@ -4,12 +4,12 @@
 特別な日付までの日数、またはその日付からの経過日数をお知らせするプラグイン。
 
 # 使い方
- <%=count_updown('eventname', 'yyyymmdd') %>
- eventname: イベント名
- yyyymmdd: 日付
+    <%=count_updown('eventname', 'yyyymmdd') %>
+    eventname: イベント名
+    yyyymmdd: 日付
 
 ヘッダやフッタなどで
- <%=count_updown('ふがふが', 'yyyymmdd') %>
+    <%=count_updown('ふがふが', 'yyyymmdd') %>
 と書くと、指定日までは「ふがふがまであと XX 日」、指定日には「ふがふが！」、指定日を過ぎると「ふがふがからもう XX 日」と出ます。はい、それだけです。
 
 # 備考

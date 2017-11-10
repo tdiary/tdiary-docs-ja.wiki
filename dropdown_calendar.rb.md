@@ -5,8 +5,8 @@
 選択するだけで使えます。
 
 通常の calendar が置き換わるので calendar を指定するとドロップダウンリストが表示されます。
- <%=calendar%>
+    <%=calendar%>
 # オプション
 tdiary.confにて、以下の例のように指定すると、ラベルの部分を置き換えることができます:
 
- @options['dropdown_calendar.label'] = '<h3>過去の日記</h3>'
+    @options['dropdown_calendar.label'] = '<h3>過去の日記</h3>'

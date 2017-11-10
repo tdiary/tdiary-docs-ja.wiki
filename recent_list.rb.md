@@ -4,14 +4,14 @@
 # 使い方
 ヘッダやフッタに以下の1行を挿入します。
 
- <%=recent_list%>
+    <%=recent_list%>
 
 パラメタ(カッコ内は未指定時の値):
- days:            何日分の日記を表示するか(20)
- date_format:     日付表示フォーマット(日記の日付フォーマット)
- title_with_body: trueで各パラグラフへのリンクのtitle属性にそのパラグラフの一部を指定(false)
- show_size:       trueで日記長を表示(false)
- show_title:      trueで各日のタイトルを表示(false)
+    days:            何日分の日記を表示するか(20)
+    date_format:     日付表示フォーマット(日記の日付フォーマット)
+    title_with_body: trueで各パラグラフへのリンクのtitle属性にそのパラグラフの一部を指定(false)
+    show_size:       trueで日記長を表示(false)
+    show_title:      trueで各日のタイトルを表示(false)
 
 # 備考
 セキュア: 不可

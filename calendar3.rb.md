@@ -6,7 +6,7 @@ http://www.yuco.net/img/2008/20080218_1.jpg
 
 # 使い方
 ヘッダかフッタに
- <%=calendar3%>
+    <%=calendar3%>
 と書きます。
 
 # 備考

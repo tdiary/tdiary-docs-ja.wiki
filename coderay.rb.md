@@ -7,7 +7,7 @@
 ```Ruby
 {{coderay :ruby, <<'EOS'
 def test(a, b)
-  return "あいうえお"
+    return "あいうえお"
 end
 EOS
 }}
@@ -28,7 +28,7 @@ tDiary 4.0以降をベースに説明します。4.0より前の場合は、ruby
 * 2. Gemfile.localに以下を記述します
 ```Ruby
 group :coderay do
-   gem 'coderay'
+    gem 'coderay'
 end
 ```
 * 3. bundle install してください。
@@ -86,7 +86,7 @@ div.CodeRay{
 .CodeRay span.line-numbers {
 	margin-right: 4px;  /* こことか */
 }
- 
+    
 div.CodeRay pre{
 	font-size 14px; /* こことか */
 	white-space: pre-wrap;

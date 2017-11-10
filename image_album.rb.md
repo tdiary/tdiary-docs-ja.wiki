@@ -11,10 +11,10 @@ Jonathan Schemoulが提供する SmoothGallery の css と javascript ライブ�
 
 ※2012-04-21 image_album.rb 0.0.5を公開しました。
 # 使い方 (wiki記法の場合)
- {{image_album}}
+    {{image_album}}
 image.rbでアップロードされたイメージを、一覧表示(latestモード)では小さなイメージ、記事表示(dayモード)では大きなイメージで表示します。記事表示で表示されるアルバムボタンを押すと、SmoothGalleryでアルバムを表示します。
 
- {{image_album image:'album/2012/1204*.jpg', key:'小石川後楽園', key2:'桜,サクラ,ザクラ', except:'水,空'}}
+    {{image_album image:'album/2012/1204*.jpg', key:'小石川後楽園', key2:'桜,サクラ,ザクラ', except:'水,空'}}
 イメージのタグ情報がある場合は、このような複雑な指定ができます。例 2012年4月に小石川後楽園で撮影した、「桜(サクラ、ザクラ)」を含み、「水や空」のタグを除くイメージを表示する。
 
 ⇒ダウンロードと詳しい使い方は、こちらにどうぞ。http://www.kohashi.org/dev/image_album.rb.html

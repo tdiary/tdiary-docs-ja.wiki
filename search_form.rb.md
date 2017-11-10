@@ -14,22 +14,22 @@
 テキストボックスの初期値(訪問者に入力を促すような文字列を指定するときに使います。省略時の動作は備考を参照)
 
 ## Namazu用
- <%= namazu_form( url, button_name, size, default_text )%>
+    <%= namazu_form( url, button_name, size, default_text )%>
 
 url(省略不可)にはNamazuのCGIのURLを指定してください(例: namazu.cgi)。button_name省略時には「Search」が使われます。
 
 ## Google(日本)用
- <%= google_form( button_name, size, default_text )%>
+    <%= google_form( button_name, size, default_text )%>
 
 button_name省略時には「Google 検索」が使われます。
 
 ## Yahoo!(日本)用
- <%= google_form( button_name, size, default_text )%>
+    <%= google_form( button_name, size, default_text )%>
 
 button_name省略時には「Yahoo! 検索」が使われます。
 
 ## 任意の検索フォーム作成用
- <%= search_form( url, query, button_name, size, default_text, first_form, last_form %>
+    <%= search_form( url, query, button_name, size, default_text, first_form, last_form %>
 
 パラメタの意味は以下の通りです:
 
@@ -53,7 +53,7 @@ button_name(省略値は「Search」)やsize、default_textは他のプラグイ
 
 なお、上記の条件下では、他の場所でも以下のプラグインが使用できます。任意のフォーム等に、検索キーワードを表示させることが可能です。
 
- <%= extract_search_keyword %>
+    <%= extract_search_keyword %>
 
 extract_search_keywordプラグインの値は、HTMLエスケープされています。もしエスケープされていない値を使いたい場合には、代わりに「@extract_search_keyword」を使ってください。
 

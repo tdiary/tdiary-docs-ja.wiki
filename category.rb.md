@@ -22,8 +22,8 @@ tDiary 5.0以降、旧来の仕様と動作を軽くしたもので置き換わ�
 2004.03.15 版以降、カテゴリのインデックスをあらかじめ保存するようになったので、それ以前の日記でカテゴリがある場合、カテゴリプラグインの設定画面でインデックスを作成してください。
 
 コマンドラインからインデックスを作成するには、日記 CGI のあるディレクトリで、
- echo 'conf=category;category_initialize=1'| \
-   sudo -u apache ./update.rb > /dev/null
+    echo 'conf=category;category_initialize=1'| \
+    sudo -u apache ./update.rb > /dev/null
 のように実行してください。
 
 もちろんsudoする必要のない環境ではsudoする必要ありません。
@@ -31,10 +31,10 @@ tDiary 5.0以降、旧来の仕様と動作を軽くしたもので置き換わ�
 ----
 追記：
 sudoする必要のない環境に、ApacheウェブサーバがsuExecと呼ばれる機能を使って動いている場合があります。このタイプのサーバは、コマンドラインからインデックスを作成するには、日記 CGI のあるディレクトリで、
- echo 'conf=category;category_initialize=1'| \
-   ./update.rb > /dev/null
+    echo 'conf=category;category_initialize=1'| \
+    ./update.rb > /dev/null
 のように実行してください。
 
 また、上記コマンドを実行しても正常に動作しない場合は、
- tdiary/tdiary/filter/default.rb
+    tdiary/tdiary/filter/default.rb
 が存在するか確認してください。

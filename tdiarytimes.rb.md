@@ -12,17 +12,17 @@ Ruby-GDが使える環境が必要です．
 
 tDiary のプラグインディレクトリに tdiarytimes.rb を入れ，プラグイン選択で使用可能な状態にします．次に index.rb と同じディレクトリに tdiarytimes.png というファイルを用意します (中身は空で構いません)．UNIXサーバでコマンドラインが使えるのならば
 
- $ touch tdiarytimes.png
+    $ touch tdiarytimes.png
 
 とすれば良いでしょう．その際，tdiarytimes.png がサーバ権限 (もしくはCGIの実行ユーザ権限) で書き込み可能なことを確認してください．
 
 ヘッダに表示するには，ヘッダの編集フォームに
 
- <p><%= tdiarytimes %></p>
+    <p><%= tdiarytimes %></p>
 
 などと追加すれば良いでしょう．
 
- <p><%= tdiarytimes 'TDIARYTIMES'%>
+    <p><%= tdiarytimes 'TDIARYTIMES'%>
 
 などとして，img タグの alt 文字列を指定することも出来ます．
 
