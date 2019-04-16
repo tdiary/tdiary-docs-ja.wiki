@@ -202,6 +202,7 @@
 * [[src.rb]]
 * [[subtitle_anchor.rb]]
 * [[svg.rb]]
+* [[system_update.rb]]
 * [[tb-send.rb]]
 * [[tb-show.rb]]
 * [[tdiarygraph_flashstyle.rb]]
