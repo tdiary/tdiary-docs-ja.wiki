@@ -65,9 +65,9 @@ misc/styleの下にあるwiki_parser.rbとwiki_style.rbを、インストール�
 
 「|」で区切ると、任意のURLへのリンクを生成できる。
 
-    [ただのにっき](http://sho.tdiary.net/)
-    [このファイル](../files/hoge.txt)
-    [ほげ](hoge:キーワード)
+    [[ただのにっき|http://sho.tdiary.net/]]
+    [[このファイル|../files/hoge.txt]]
+    [[ほげ|hoge:キーワード]]
 
 なお、上記構文で右側のURL部分がtDiaryのアンカー風(20030125#p03とか)の場合は、myプラグインに展開される。
 
