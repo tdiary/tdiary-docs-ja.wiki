@@ -49,8 +49,12 @@ ASINとはアマゾン独自の商品管理IDです。
 ## 設定
 tdiary.confおよび設定画面にて、以下のオプションが使えます。
 
+**2019年、Amazonのアソシエイト用API (PA-API)の仕様や制限に変更があり、このプラグインを使うためにいくつかの追加設定が必要になりました。[アソシエイト・セントラル - Product Advertising API](https://affiliate.amazon.co.jp/assoc_credentials/home)からアクセスキーとシークレットキーを入手し、tdiary.confに指定する必要があります。**
+
+### @options['amazon.access_key'] (tdiary.confのみ)
+### @options['amazon.secret_key'] (tdiary.confのみ)
 ### @options['amazon.aid']
-アソシエイトIDを指定することで、自分のアソシエイトプログラムを利用できます。このオプションは設定画面から変更可能です。省略した場合、Amazon認証プロキシ運用者のIDが指定されます。またこのIDは現在tDiaryが稼動している言語に応じた国のAmazonでのみ使われます(日本語ならjp、英語ならus)。その他の国の商品をアソシエイトID付きでリンクしたい場合にはtdiary.confにて国別指定をして下さい。
+アクセスキー、シークレットキーおよびアソシエイトID(パートナータグ)を指定することで、自分のアソシエイトプログラムを利用できます。これらのオプションのうち、設定画面から変更可能なのは`amazon.aid`のみです。省略はできません。
 
 ### @options['amazon.aid.XX']
 XXの部分にAmazonが対応している各国を表す2文字を指定することで、各国それぞれのアソシエイトIDを指定できます(日本ならjp、米国ならusなど)。
