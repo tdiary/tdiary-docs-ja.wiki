@@ -139,6 +139,7 @@
 * [[nicovideo.rb]]
 * [[notify_miniblog.rb]]
 * [[ohmsha_estore.rb]]
+* [[openbd.rb]]
 * [[openid.rb]]
 * [[opensearch_ad.rb]]
 * [[output_rdf.rb]]
